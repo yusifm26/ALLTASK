@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\bin\Debug\net10.0\testingcode.exe
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\bin\Debug\net10.0\testingcode.deps.json
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\bin\Debug\net10.0\testingcode.runtimeconfig.json
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\bin\Debug\net10.0\testingcode.dll
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\bin\Debug\net10.0\testingcode.pdb
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\testingcode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\testingcode.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\testingcode.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\testingcode.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\testingcode.dll
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\refint\testingcode.dll
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\testingcode.pdb
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\testingcode.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\Test\testingcode\testingcode\obj\Debug\net10.0\ref\testingcode.dll

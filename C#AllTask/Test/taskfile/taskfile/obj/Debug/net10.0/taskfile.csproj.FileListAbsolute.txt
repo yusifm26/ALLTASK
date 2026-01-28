@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\bin\Debug\net10.0\taskfile.exe
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\bin\Debug\net10.0\taskfile.deps.json
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\bin\Debug\net10.0\taskfile.runtimeconfig.json
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\bin\Debug\net10.0\taskfile.dll
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\bin\Debug\net10.0\taskfile.pdb
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\taskfile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\taskfile.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\taskfile.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\taskfile.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\taskfile.dll
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\refint\taskfile.dll
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\taskfile.pdb
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\taskfile.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\Test\taskfile\taskfile\obj\Debug\net10.0\ref\taskfile.dll
